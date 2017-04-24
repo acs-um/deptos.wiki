@@ -1,5 +1,6 @@
 ```
-deptos -->   departamentos --> __pycache__
+deptos -->   
+         |-> departamentos --> __pycache__
          |                   | -> migrations
          |                   | -> static --> css
          |                   | -> __init__.py
