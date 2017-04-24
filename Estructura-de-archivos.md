@@ -24,5 +24,7 @@ deptos -->   departamentos --> __pycache__
          |              | -> tests.py
          |              | -> views.py
          |
-         |-> templates
+         |-> templates --> departamentos --> *.html
+         |               | -> usuarios --> *.html
+         |               | -> otra app --> *.html
 ```
