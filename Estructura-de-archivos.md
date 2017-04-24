@@ -1,5 +1,5 @@
 ```
-deptos -->   
+deptos --   
          |-> departamentos --> __pycache__
          |                   | -> migrations
          |                   | -> static --> css
