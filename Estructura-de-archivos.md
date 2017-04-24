@@ -1,3 +1,4 @@
+```
 deptos -->   departamentos --> __pycache__
          |                   | -> migrations
          |                   | -> static --> css
@@ -24,3 +25,4 @@ deptos -->   departamentos --> __pycache__
          |              | -> views.py
          |
          |-> templates
+```
