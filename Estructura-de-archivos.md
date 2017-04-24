@@ -2,7 +2,7 @@
 deptos -->   
          |-> departamentos --> __pycache__
          |                   | -> migrations
-         |                   | -> static --> css
+         |                   | -> static --> css --> *.css
          |                   | -> __init__.py
          |                   | -> admin.py
          |                   | -> urls.py
@@ -19,7 +19,7 @@ deptos -->
          |
          |-> usuarios --> __pycache__
          |              | -> migrations
-         |              | -> static --> css
+         |              | -> static --> css --> *.css
          |              | -> __init__.py
          |              | -> admin.py
          |              | -> urls.py
