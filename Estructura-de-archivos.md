@@ -5,6 +5,7 @@ deptos -->
          |                   | -> static --> css
          |                   | -> __init__.py
          |                   | -> admin.py
+         |                   | -> urls.py
          |                   | -> models.py
          |                   | -> tests.py
          |                   | -> views.py
@@ -21,11 +22,12 @@ deptos -->
          |              | -> static --> css
          |              | -> __init__.py
          |              | -> admin.py
+         |              | -> urls.py
          |              | -> models.py
          |              | -> tests.py
          |              | -> views.py
          |
          |-> templates --> departamentos --> *.html
-         |               | -> usuarios --> *.html
-         |               | -> otra app --> *.html
+                         | -> usuarios --> *.html
+                         | -> otra app --> *.html
 ```
