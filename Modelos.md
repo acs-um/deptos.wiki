@@ -2,10 +2,12 @@ Departamento:
    * id.
    * titulo.
    * descripcion.
-   * ubicacion.
+   * latitud.
+   * longitud.
    * capacidad.
+   * localidad.
    * precio.
-   * id_dueño.
+   * id_usuario.
 
 Usuario:
    * id.
@@ -17,11 +19,11 @@ Mensaje:
    * id.
    * texto.
    * fecha_envio.
-   * id_depto.
+   * id_departamento.
    * id_emisor.
    * id_receptor.
 
 Foto:
    * id.
    * imagen.
-   * id_depto.
+   * id_departamento.
