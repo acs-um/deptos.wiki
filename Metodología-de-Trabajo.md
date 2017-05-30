@@ -11,3 +11,4 @@
     * Recordar actualizar previamente nuestra rama con Master("git rebase master").
     * Luego crear su correspondiente "Pull Request".
 * Todo colaborador tiene la responsabilidad de revisar debidamente cada "Pull Request" publicado.
+* Un "Pull Request" no puede ser aceptado por su propio autor.
