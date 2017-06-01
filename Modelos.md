@@ -7,7 +7,7 @@ Departamento:
    * capacidad.
    * localidad.
    * precio.
-   * id_usuario.
+   * usuario.
 
 Usuario:
    * id.
@@ -19,11 +19,15 @@ Mensaje:
    * id.
    * texto.
    * fecha_envio.
-   * id_departamento.
-   * id_emisor.
-   * id_receptor.
+   * emisor.
+   * receptor.
+
+Comentario:
+   * id
+   * emisor
+   * departamento
 
 Foto:
    * id.
    * imagen.
-   * id_departamento.
+   * departamento.
