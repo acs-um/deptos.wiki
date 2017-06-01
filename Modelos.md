@@ -23,9 +23,11 @@ Mensaje:
    * receptor.
 
 Comentario:
-   * id
-   * emisor
-   * departamento
+   * id.
+   * texto.
+   * fecha_envio.
+   * emisor.
+   * departamento.
 
 Foto:
    * id.
